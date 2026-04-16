@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Health Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/heroicons@2.0.18/dist/heroicons.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .page {
+      display: none;
+    }
+    .page.active {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">Health Management System</h1>
+    <div class="hidden md:flex gap-6 font-medium">
+      <button onclick="showPage('home')" class="hover:text-blue-600">Home</button>
+      <button onclick="showPage('healthCheck')" class="hover:text-blue-600">Health Check</button>
+      <button onclick="showPage('recommendations')" class="hover:text-blue-600">Recommendations</button>
+      <button onclick="showPage('routine')" class="hover:text-blue-600">Routine</button>
+      <button onclick="showPage('mental')" class="hover:text-blue-600">Mental Health</button>
+      <button onclick="showPage('profile')" class="hover:text-blue-600">Profile</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="page active">
+  <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Your Personal Health Companion</h2>
+      <p class="text-gray-600 mb-8">
+        Manage your health, check symptoms, explore recommendations, and improve your mental and physical well-being.
+      </p>
+      <div class="flex gap-4">
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Get Started</button>
+        <button class="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50 transition">Check Health</button>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-8">
+      <ul class="space-y-4">
+        <li>✅ Health Check & Precautions</li>
+        <li>✅ Daily Routine Guidance</li>
+        <li>✅ Mental Health Support</li>
+        <li>✅ AI Symptom Checker (UI)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HEALTH CHECK ================= -->
+<section id="healthCheck" class="page">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8 text-blue-700">Health Check</h2>
+
+    <div class="bg-white p-6 rounded-xl shadow mb-8">
+      <label class="font-medium">Select Problem / Disease</label>
+      <select class="w-full mt-3 p-3 border rounded-lg">
+        <option>Fever</option>
+        <option>Cold & Cough</option>
+        <option>Headache</option>
+        <option>Stomach Pain</option>
+      </select>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-green-50 p-6 rounded-xl shadow">
+        <h3 class="font-semibold mb-2">✅ What To Do</h3>
+        <p>Rest, stay hydrated, consult a doctor if symptoms persist.</p>
+      </div>
+
+      <div class="bg-red-50 p-6 rounded-xl shadow">
+        <h3 class="font-semibold mb-2">❌ What Not To Do</h3>
+        <p>Avoid self-medication and junk food.</p>
+      </div>
+
+      <div class="bg-blue-50 p-6 rounded-xl shadow">
+        <h3 class="font-semibold mb-2">🛡 Precautions</h3>
+        <p>Maintain hygiene and proper nutrition.</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="font-semibold mb-2">🏥 Nearest Hospital</h3>
+        <p>City Care Hospital (UI Placeholder)</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="font-semibold mb-2">💊 Recommended Medicines</h3>
+        <ul class="list-disc ml-5">
+          <li>Paracetamol</li>
+          <li>ORS</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RECOMMENDATIONS ================= -->
+<section id="recommendations" class="page">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8 text-blue-700">Recommendations</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold">Healthline</h3>
+        <p class="text-sm text-gray-600">Trusted health articles</p>
+        <button class="mt-4 text-blue-600">Visit</button>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold">WebMD</h3>
+        <p class="text-sm text-gray-600">Medical information & advice</p>
+        <button class="mt-4 text-blue-600">Visit</button>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="font-semibold">Medicine Suggestions</h3>
+        <p class="text-sm text-gray-600">Basic OTC guidance (UI only)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAILY ROUTINE ================= -->
+<section id="routine" class="page">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8 text-blue-700">Daily Routine</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="font-semibold">🏃 Morning Walk</h3>
+        <p>30 minutes of light walking.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="font-semibold">🧘 Meditation</h3>
+        <p>10 minutes mindfulness.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="font-semibold">🥗 Healthy Diet</h3>
+        <p>Balanced meals throughout the day.</p>
+      </div>
+    </div>
+
+    <button class="mt-8 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+      Add Routine
+    </button>
+  </div>
+</section>
+
+<!-- ================= MENTAL HEALTH ================= -->
+<section id="mental" class="page">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8
